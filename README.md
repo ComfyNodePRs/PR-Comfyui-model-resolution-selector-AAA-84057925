@@ -3,6 +3,8 @@
 [![tests](https://github.com/Omg-ciTy/Comfyui-model-resolution-selector-AAA/actions/workflows/tests.yml/badge.svg)](https://github.com/Omg-ciTy/Comfyui-model-resolution-selector-AAA/actions/workflows/tests.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
+![Model Resolution Selector](banner.png)
+
 **Aspect ratio first, model family second, resolution third** — and every resolution tells you which model officially recommends it.
 
 A ComfyUI custom node whose only output is **two plain INTs (`width`, `height`)**, so it drops into `EmptyLatentImage`,
@@ -30,14 +32,23 @@ so the two can live in the same workflow.
 
 ## 安装
 
-**方式一：git clone（可 `git pull` 更新）**
+**方式一：ComfyUI Registry（推荐，可在 Manager 里升级）**
+
+```bash
+comfy node install model-resolution-selector
+```
+
+或在 **ComfyUI-Manager** 里搜索 `Model Resolution Selector`。Registry 页面：
+<https://registry.comfy.org/nodes/model-resolution-selector>
+
+**方式二：git clone（可 `git pull` 更新）**
 
 ```bash
 cd <ComfyUI>/custom_nodes
 git clone https://github.com/Omg-ciTy/Comfyui-model-resolution-selector-AAA
 ```
 
-**方式二：手动拷贝** —— 把整个 `comfyui-resolution-selector` 文件夹放进 `custom_nodes`：
+**方式三：手动拷贝** —— 把整个 `comfyui-resolution-selector` 文件夹放进 `custom_nodes`：
 
 ```
 <ComfyUI>/custom_nodes/comfyui-resolution-selector/
@@ -159,6 +170,22 @@ python tools/dump_table.py
 
 内置节点适合“我要 1.5MP 随便多少像素”，本插件适合“我要 Qwen-Image 2.1 官方那个 2752×1536”。
 两者可以在同一个工作流里共存。
+
+## 发布到 ComfyUI Registry
+
+元数据在 `pyproject.toml`，打包范围由 `.comfyignore` 决定（只发节点本体，不带 `tests/`、`docs/`、`tools/`）。
+
+```bash
+# 预览：打印请求体和归档文件清单，不联网
+python tools/publish_registry.py --dry-run
+
+# 发布（API key 在 registry.comfy.org → 你的 publisher → Create API key 生成）
+set COMFY_REGISTRY_TOKEN=...      # PowerShell: $env:COMFY_REGISTRY_TOKEN='...'
+python tools/publish_registry.py --publisher <publisher-id> --changelog "..."
+```
+
+也可以装 `comfy-cli` 后用官方命令：`comfy node publish`。两者走的是同一套 registry 接口
+（`POST /publishers/<publisher>/nodes/<node-id>/versions` 拿签名 URL，再 `PUT` 上传 zip）。
 
 ## License
 

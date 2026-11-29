@@ -1,0 +1,15 @@
+# Files that live in git but are kept out of the Comfy Registry archive.
+# `comfy node publish` (or tools/publish_registry.py) zips git-tracked files
+# and drops everything matched here, so the installed node stays lean.
+
+.github/
+tools/
+tests/
+docs/
+examples/
+
+# local scratch
+node.zip
+*.latent
+probe_*.json
+.comfyignore.tmp

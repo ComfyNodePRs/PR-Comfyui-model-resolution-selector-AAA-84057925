@@ -1,12 +1,13 @@
 [project]
-name = "comfyui-model-resolution-selector"
-version = "1.1.0"
-description = "Two layer resolution picker for ComfyUI: aspect ratio first, then the official resolution buckets of each model family (SD1.5 / SDXL / Qwen-Image 1.0 / Qwen-Image 2.1 / Krea-2 / FLUX.2 / FLUX.3 / MOSS), with a ladder of extra sizes inside each model's own budget."
+name = "model-resolution-selector"
+version = "1.2.0"
+description = "Resolution picker for ComfyUI with two layers: pick an aspect ratio first, then a size that is tagged with the model family it is official or in-budget for (SD1.5 / SDXL / Qwen-Image 1.0 / Qwen-Image 2.1 / Krea-2 / FLUX.2 / FLUX.3 / MOSS)."
 license = { text = "MIT" }
 requires-python = ">=3.10"
 dependencies = []
 keywords = ["comfyui", "resolution", "aspect ratio", "sdxl", "flux", "qwen-image", "moss", "krea"]
 classifiers = [
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "License :: OSI Approved :: MIT License",
     "Topic :: Multimedia :: Graphics",
@@ -15,9 +16,14 @@ classifiers = [
 [project.urls]
 Repository = "https://github.com/Omg-ciTy/Comfyui-model-resolution-selector-AAA"
 Issues = "https://github.com/Omg-ciTy/Comfyui-model-resolution-selector-AAA/issues"
+Documentation = "https://github.com/Omg-ciTy/Comfyui-model-resolution-selector-AAA#readme"
 
 [tool.comfy]
+# PLACEHOLDER: must equal the publisher id you created at https://registry.comfy.org
+# (shown as @<publisher-id> on the publisher page). Publishing returns 404 if it
+# does not match, so fix this line before running tools/publish_registry.py.
 PublisherId = "omg-city"
-DisplayName = "Model Resolution Selector"
-Icon = ""
+DisplayName = "Model Resolution Selector (比例 → 模型 → 分辨率)"
+Icon = "https://raw.githubusercontent.com/Omg-ciTy/Comfyui-model-resolution-selector-AAA/main/icon.png"
+Banner = "https://raw.githubusercontent.com/Omg-ciTy/Comfyui-model-resolution-selector-AAA/main/banner.png"
 requires-comfyui = ">=0.25.0"

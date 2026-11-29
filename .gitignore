@@ -15,6 +15,16 @@ tools/scan_frontend.cjs
 probe_*.json
 *.latent
 
+# Local scratch used while packaging / publishing
+.tmp/
+.cli/
+.cli2/
+.dl/
+.dl2/
+.pipcache/
+*.log
+node.zip
+
 # Editors / OS
 .vscode/
 .idea/
