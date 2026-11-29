@@ -19,10 +19,9 @@ Issues = "https://github.com/Omg-ciTy/Comfyui-model-resolution-selector-AAA/issu
 Documentation = "https://github.com/Omg-ciTy/Comfyui-model-resolution-selector-AAA#readme"
 
 [tool.comfy]
-# PLACEHOLDER: must equal the publisher id you created at https://registry.comfy.org
-# (shown as @<publisher-id> on the publisher page). Publishing returns 404 if it
-# does not match, so fix this line before running tools/publish_registry.py.
-PublisherId = "omg-city"
+# Must equal the publisher id you created at https://registry.comfy.org
+# (shown as @<publisher-id>). Publishing returns 404 if it does not match.
+PublisherId = "omg-cityy"
 DisplayName = "Model Resolution Selector (比例 → 模型 → 分辨率)"
 Icon = "https://raw.githubusercontent.com/Omg-ciTy/Comfyui-model-resolution-selector-AAA/main/icon.png"
 Banner = "https://raw.githubusercontent.com/Omg-ciTy/Comfyui-model-resolution-selector-AAA/main/banner.png"
