@@ -1,0 +1,469 @@
+1:1 (Square)   (20 条)
+      512x512      0.25MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      640x640      0.39MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      768x768      0.56MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      896x896      0.77MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1024x1024     1.00MP  SDXL 官方 | SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | Krea-2 模板 | FLUX.2 | FLUX.2 1MP | FLUX.3 | FLUX.3 1k | MOSS | MOSS 1M
+     1248x1248     1.49MP  MOSS 1.5M
+     1280x1280     1.56MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1328x1328     1.68MP  Qwen-Image 1.0 官方
+     1440x1440     1.98MP  MOSS 2M
+     1536x1536     2.25MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1792x1792     3.06MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1920x1920     3.52MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2048x2048     4.00MP  Qwen-Image 2.1 官方 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.2 4MP | FLUX.3 | FLUX.3 2k | MOSS
+     2160x2160     4.45MP  FLUX.3
+     2560x2560     6.25MP  FLUX.3
+     2880x2880     7.91MP  FLUX.3
+     3072x3072     9.00MP  FLUX.3
+     3440x3440    11.29MP  FLUX.3
+     3840x3840    14.06MP  FLUX.3
+     4096x4096    16.00MP  FLUX.3 | FLUX.3 4k
+
+4:3 (Standard)   (29 条)
+      688x512      0.34MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      848x640      0.52MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1024x768      0.75MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1168x880      0.98MP  Krea-2 模板 | FLUX.2 1MP | FLUX.3 1k | MOSS 1M
+     1152x896      0.98MP  SDXL 官方
+     1200x896      1.03MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1280x960      1.17MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1360x1024     1.33MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1440x1072     1.47MP  MOSS 1.5M
+     1472x1140     1.60MP  Qwen-Image 1.0 官方
+     1536x1152     1.69MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1664x1248     1.98MP  MOSS 2M
+     1712x1280     2.09MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1792x1344     2.30MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1920x1440     2.64MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2048x1536     3.00MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2160x1616     3.33MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2352x1760     3.95MP  FLUX.2 4MP | FLUX.3 2k
+     2384x1792     4.07MP  FLUX.3
+     2400x1792     4.10MP  Qwen-Image 2.1 官方
+     2560x1920     4.69MP  FLUX.3
+     2736x2048     5.34MP  FLUX.3
+     2880x2160     5.93MP  FLUX.3
+     3072x2304     6.75MP  FLUX.3
+     3408x2560     8.32MP  FLUX.3
+     3440x2576     8.45MP  FLUX.3
+     3840x2880    10.55MP  FLUX.3
+     4096x3072    12.00MP  FLUX.3
+     4720x3536    15.92MP  FLUX.3 4k
+
+3:4 (Portrait Standard)   (29 条)
+      512x688      0.34MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      640x848      0.52MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      768x1024     0.75MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      880x1168     0.98MP  Krea-2 模板 | FLUX.2 1MP | FLUX.3 1k | MOSS 1M
+      896x1152     0.98MP  SDXL 官方
+      896x1200     1.03MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      960x1280     1.17MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1024x1360     1.33MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1072x1440     1.47MP  MOSS 1.5M
+     1140x1472     1.60MP  Qwen-Image 1.0 官方
+     1152x1536     1.69MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1248x1664     1.98MP  MOSS 2M
+     1280x1712     2.09MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1344x1792     2.30MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1440x1920     2.64MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1536x2048     3.00MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1616x2160     3.33MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1760x2352     3.95MP  FLUX.2 4MP | FLUX.3 2k
+     1792x2384     4.07MP  FLUX.3
+     1792x2400     4.10MP  Qwen-Image 2.1 官方
+     1920x2560     4.69MP  FLUX.3
+     2048x2736     5.34MP  FLUX.3
+     2160x2880     5.93MP  FLUX.3
+     2304x3072     6.75MP  FLUX.3
+     2560x3408     8.32MP  FLUX.3
+     2576x3440     8.45MP  FLUX.3
+     2880x3840    10.55MP  FLUX.3
+     3072x4096    12.00MP  FLUX.3
+     3536x4720    15.92MP  FLUX.3 4k
+
+3:2 (Photo)   (26 条)
+      768x512      0.38MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      960x640      0.59MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1024x688      0.67MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1152x768      0.84MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1216x832      0.96MP  SDXL 官方
+     1248x832      0.99MP  Krea-2 模板 | FLUX.2 1MP | FLUX.3 1k | MOSS 1M
+     1280x848      1.04MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1344x896      1.15MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1536x1024     1.50MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS | MOSS 1.5M
+     1584x1056     1.60MP  Qwen-Image 1.0 官方
+     1760x1168     1.96MP  MOSS 2M
+     1792x1200     2.05MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1920x1280     2.34MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2048x1360     2.66MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2160x1440     2.97MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2304x1536     3.38MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2496x1664     3.96MP  FLUX.2 4MP | FLUX.3 2k
+     2528x1696     4.09MP  Qwen-Image 2.1 官方
+     2560x1712     4.18MP  FLUX.3
+     2688x1792     4.59MP  FLUX.3
+     2880x1920     5.27MP  FLUX.3
+     3072x2048     6.00MP  FLUX.3
+     3440x2288     7.51MP  FLUX.3
+     3840x2560     9.38MP  FLUX.3
+     4096x2736    10.69MP  FLUX.3
+     5008x3344    15.97MP  FLUX.3 4k
+
+2:3 (Portrait Photo)   (26 条)
+      512x768      0.38MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      640x960      0.59MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      688x1024     0.67MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      768x1152     0.84MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      832x1216     0.96MP  SDXL 官方
+      832x1248     0.99MP  Krea-2 模板 | FLUX.2 1MP | FLUX.3 1k | MOSS 1M
+      848x1280     1.04MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      896x1344     1.15MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1024x1536     1.50MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS | MOSS 1.5M
+     1056x1584     1.60MP  Qwen-Image 1.0 官方
+     1168x1760     1.96MP  MOSS 2M
+     1200x1792     2.05MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1280x1920     2.34MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1360x2048     2.66MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1440x2160     2.97MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1536x2304     3.38MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1664x2496     3.96MP  FLUX.2 4MP | FLUX.3 2k
+     1696x2528     4.09MP  Qwen-Image 2.1 官方
+     1712x2560     4.18MP  FLUX.3
+     1792x2688     4.59MP  FLUX.3
+     1920x2880     5.27MP  FLUX.3
+     2048x3072     6.00MP  FLUX.3
+     2288x3440     7.51MP  FLUX.3
+     2560x3840     9.38MP  FLUX.3
+     2736x4096    10.69MP  FLUX.3
+     3344x5008    15.97MP  FLUX.3 4k
+
+16:9 (Widescreen)   (29 条)
+      912x512      0.45MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1024x576      0.56MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1136x640      0.69MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1280x720      0.88MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1536x640      0.94MP  SDXL 官方
+     1360x768      1.00MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | Krea-2 模板 | FLUX.2 | FLUX.2 1MP | FLUX.3 | FLUX.3 1k | MOSS | MOSS 1M
+     1536x864      1.27MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1600x896      1.37MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1664x928      1.47MP  Qwen-Image 1.0 官方 | MOSS 1.5M
+     1792x1008     1.72MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1824x1024     1.78MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1920x1072     1.96MP  MOSS 2M
+     1920x1088     1.99MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2048x1152     2.25MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2160x1216     2.50MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2272x1280     2.77MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2560x1440     3.52MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2720x1536     3.98MP  FLUX.2 4MP | FLUX.3 2k
+     2736x1536     4.01MP  FLUX.3
+     2752x1536     4.03MP  Qwen-Image 2.1 官方
+     2880x1616     4.44MP  FLUX.3
+     3072x1728     5.06MP  FLUX.3
+     3184x1792     5.44MP  FLUX.3
+     3440x1936     6.35MP  FLUX.3
+     3648x2048     7.12MP  FLUX.3
+     3840x2160     7.91MP  FLUX.3
+     4096x2304     9.00MP  FLUX.3
+     4544x2560    11.09MP  FLUX.3
+     5456x3072    15.98MP  FLUX.3 4k
+
+9:16 (Portrait Widescreen)   (29 条)
+      512x912      0.45MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      576x1024     0.56MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      640x1136     0.69MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      720x1280     0.88MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      640x1536     0.94MP  SDXL 官方
+      768x1360     1.00MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | Krea-2 模板 | FLUX.2 | FLUX.2 1MP | FLUX.3 | FLUX.3 1k | MOSS | MOSS 1M
+      864x1536     1.27MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      896x1600     1.37MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      928x1664     1.47MP  Qwen-Image 1.0 官方 | MOSS 1.5M
+     1008x1792     1.72MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1024x1824     1.78MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1072x1920     1.96MP  MOSS 2M
+     1088x1920     1.99MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1152x2048     2.25MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1216x2160     2.50MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1280x2272     2.77MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1440x2560     3.52MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1536x2720     3.98MP  FLUX.2 4MP | FLUX.3 2k
+     1536x2736     4.01MP  FLUX.3
+     1536x2752     4.03MP  Qwen-Image 2.1 官方
+     1616x2880     4.44MP  FLUX.3
+     1728x3072     5.06MP  FLUX.3
+     1792x3184     5.44MP  FLUX.3
+     1936x3440     6.35MP  FLUX.3
+     2048x3648     7.12MP  FLUX.3
+     2160x3840     7.91MP  FLUX.3
+     2304x4096     9.00MP  FLUX.3
+     2560x4544    11.09MP  FLUX.3
+     3072x5456    15.98MP  FLUX.3 4k
+
+5:4 (Standard 5:4)   (25 条)
+      640x512      0.31MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      800x640      0.49MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      960x768      0.70MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1024x816      0.80MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1120x896      0.96MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1136x912      0.99MP  Krea-2 模板 | FLUX.2 1MP | FLUX.3 1k | MOSS 1M
+     1280x1024     1.25MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1392x1120     1.49MP  MOSS 1.5M
+     1536x1232     1.80MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1600x1280     1.95MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1616x1280     1.97MP  MOSS 2M
+     1792x1440     2.46MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1920x1536     2.81MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2048x1632     3.19MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2160x1728     3.56MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2240x1792     3.83MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2288x1824     3.98MP  FLUX.2 4MP | FLUX.3 2k
+     2560x2048     5.00MP  FLUX.3
+     2880x2304     6.33MP  FLUX.3
+     3072x2464     7.22MP  FLUX.3
+     3200x2560     7.81MP  FLUX.3
+     3440x2752     9.03MP  FLUX.3
+     3840x3072    11.25MP  FLUX.3
+     4096x3280    12.81MP  FLUX.3
+     4576x3648    15.92MP  FLUX.3 4k
+
+4:5 (Portrait 4:5)   (25 条)
+      512x640      0.31MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      640x800      0.49MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      768x960      0.70MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      816x1024     0.80MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      896x1120     0.96MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      912x1136     0.99MP  Krea-2 模板 | FLUX.2 1MP | FLUX.3 1k | MOSS 1M
+     1024x1280     1.25MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1120x1392     1.49MP  MOSS 1.5M
+     1232x1536     1.80MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1280x1600     1.95MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1280x1616     1.97MP  MOSS 2M
+     1440x1792     2.46MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1536x1920     2.81MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1632x2048     3.19MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1728x2160     3.56MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1792x2240     3.83MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1824x2288     3.98MP  FLUX.2 4MP | FLUX.3 2k
+     2048x2560     5.00MP  FLUX.3
+     2304x2880     6.33MP  FLUX.3
+     2464x3072     7.22MP  FLUX.3
+     2560x3200     7.81MP  FLUX.3
+     2752x3440     9.03MP  FLUX.3
+     3072x3840    11.25MP  FLUX.3
+     3280x4096    12.81MP  FLUX.3
+     3648x4576    15.92MP  FLUX.3 4k
+
+7:5 (Landscape 7:5)   (27 条)
+      720x512      0.35MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      896x640      0.55MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1024x736      0.72MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1072x768      0.79MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1200x864      0.99MP  Krea-2 模板 | FLUX.2 1MP | FLUX.3 1k | MOSS 1M
+     1248x896      1.07MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1280x912      1.11MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1440x1024     1.41MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1472x1056     1.48MP  MOSS 1.5M
+     1536x1104     1.62MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1712x1216     1.99MP  MOSS 2M
+     1792x1280     2.19MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1920x1376     2.52MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2048x1456     2.84MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2144x1536     3.14MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2160x1536     3.16MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2416x1728     3.98MP  FLUX.2 4MP | FLUX.3 2k
+     2512x1792     4.29MP  FLUX.3
+     2560x1824     4.45MP  FLUX.3
+     2864x2048     5.59MP  FLUX.3
+     2880x2064     5.67MP  FLUX.3
+     3072x2192     6.42MP  FLUX.3
+     3440x2464     8.08MP  FLUX.3
+     3584x2560     8.75MP  FLUX.3
+     3840x2736    10.02MP  FLUX.3
+     4096x2928    11.44MP  FLUX.3
+     4832x3456    15.93MP  FLUX.3 4k
+
+5:7 (Portrait 7:5)   (27 条)
+      512x720      0.35MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      640x896      0.55MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      736x1024     0.72MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      768x1072     0.79MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      864x1200     0.99MP  Krea-2 模板 | FLUX.2 1MP | FLUX.3 1k | MOSS 1M
+      896x1248     1.07MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      912x1280     1.11MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1024x1440     1.41MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1056x1472     1.48MP  MOSS 1.5M
+     1104x1536     1.62MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1216x1712     1.99MP  MOSS 2M
+     1280x1792     2.19MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1376x1920     2.52MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1456x2048     2.84MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1536x2144     3.14MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1536x2160     3.16MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1728x2416     3.98MP  FLUX.2 4MP | FLUX.3 2k
+     1792x2512     4.29MP  FLUX.3
+     1824x2560     4.45MP  FLUX.3
+     2048x2864     5.59MP  FLUX.3
+     2064x2880     5.67MP  FLUX.3
+     2192x3072     6.42MP  FLUX.3
+     2464x3440     8.08MP  FLUX.3
+     2560x3584     8.75MP  FLUX.3
+     2736x3840    10.02MP  FLUX.3
+     2928x4096    11.44MP  FLUX.3
+     3456x4832    15.93MP  FLUX.3 4k
+
+7:4 (SDXL Wide)   (26 条)
+      896x512      0.44MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1024x592      0.58MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1120x640      0.68MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1280x736      0.90MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1344x768      0.98MP  SDXL 官方 | SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | Krea-2 模板 | FLUX.2 | FLUX.2 1MP | FLUX.3 | FLUX.3 1k | MOSS | MOSS 1M
+     1536x880      1.29MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1568x896      1.34MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1648x944      1.48MP  MOSS 1.5M
+     1792x1024     1.75MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1904x1088     1.98MP  MOSS 2M
+     1920x1104     2.02MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2048x1168     2.28MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2160x1232     2.54MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2240x1280     2.73MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2560x1456     3.55MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2688x1536     3.94MP  Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2704x1536     3.96MP  FLUX.2 4MP | FLUX.3 2k
+     2880x1648     4.53MP  FLUX.3
+     3072x1760     5.16MP  FLUX.3
+     3136x1792     5.36MP  FLUX.3
+     3440x1968     6.46MP  FLUX.3
+     3584x2048     7.00MP  FLUX.3
+     3840x2192     8.03MP  FLUX.3
+     4096x2336     9.12MP  FLUX.3
+     4480x2560    10.94MP  FLUX.3
+     5408x3088    15.93MP  FLUX.3 4k
+
+4:7 (SDXL Tall)   (26 条)
+      512x896      0.44MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      592x1024     0.58MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      640x1120     0.68MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      736x1280     0.90MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      768x1344     0.98MP  SDXL 官方 | SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | Krea-2 模板 | FLUX.2 | FLUX.2 1MP | FLUX.3 | FLUX.3 1k | MOSS | MOSS 1M
+      880x1536     1.29MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      896x1568     1.34MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      944x1648     1.48MP  MOSS 1.5M
+     1024x1792     1.75MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1088x1904     1.98MP  MOSS 2M
+     1104x1920     2.02MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1168x2048     2.28MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1232x2160     2.54MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1280x2240     2.73MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1456x2560     3.55MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1536x2688     3.94MP  Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1536x2704     3.96MP  FLUX.2 4MP | FLUX.3 2k
+     1648x2880     4.53MP  FLUX.3
+     1760x3072     5.16MP  FLUX.3
+     1792x3136     5.36MP  FLUX.3
+     1968x3440     6.46MP  FLUX.3
+     2048x3584     7.00MP  FLUX.3
+     2192x3840     8.03MP  FLUX.3
+     2336x4096     9.12MP  FLUX.3
+     2560x4480    10.94MP  FLUX.3
+     3088x5408    15.93MP  FLUX.3 4k
+
+21:9 (Ultrawide)   (27 条)
+     1024x432      0.42MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1200x512      0.59MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1280x544      0.66MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1488x640      0.91MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1536x656      0.96MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1552x656      0.97MP  Krea-2 模板 | FLUX.2 1MP | FLUX.3 1k | MOSS 1M
+     1792x768      1.31MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1904x816      1.48MP  MOSS 1.5M
+     1920x816      1.49MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2048x880      1.72MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2096x896      1.79MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2160x928      1.91MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2208x944      1.99MP  MOSS 2M
+     2384x1024     2.33MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2560x1104     2.70MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2880x1232     3.38MP  FLUX.2 | FLUX.3 | MOSS
+     2992x1280     3.65MP  FLUX.2 | FLUX.3 | MOSS
+     3072x1312     3.84MP  FLUX.2 | FLUX.3 | MOSS
+     3120x1328     3.95MP  FLUX.2 4MP | FLUX.3 2k
+     3440x1472     4.83MP  FLUX.3
+     3584x1536     5.25MP  FLUX.3
+     3840x1648     6.04MP  FLUX.3
+     4096x1760     6.88MP  FLUX.3
+     4176x1792     7.14MP  FLUX.3
+     4784x2048     9.34MP  FLUX.3
+     5968x2560    14.57MP  FLUX.3
+     6256x2672    15.94MP  FLUX.3 4k
+
+9:21 (Portrait Ultrawide)   (27 条)
+      432x1024     0.42MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      512x1200     0.59MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      544x1280     0.66MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      640x1488     0.91MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      656x1536     0.96MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      656x1552     0.97MP  Krea-2 模板 | FLUX.2 1MP | FLUX.3 1k | MOSS 1M
+      768x1792     1.31MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      816x1904     1.48MP  MOSS 1.5M
+      816x1920     1.49MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      880x2048     1.72MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      896x2096     1.79MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      928x2160     1.91MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      944x2208     1.99MP  MOSS 2M
+     1024x2384     2.33MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1104x2560     2.70MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1232x2880     3.38MP  FLUX.2 | FLUX.3 | MOSS
+     1280x2992     3.65MP  FLUX.2 | FLUX.3 | MOSS
+     1312x3072     3.84MP  FLUX.2 | FLUX.3 | MOSS
+     1328x3120     3.95MP  FLUX.2 4MP | FLUX.3 2k
+     1472x3440     4.83MP  FLUX.3
+     1536x3584     5.25MP  FLUX.3
+     1648x3840     6.04MP  FLUX.3
+     1760x4096     6.88MP  FLUX.3
+     1792x4176     7.14MP  FLUX.3
+     2048x4784     9.34MP  FLUX.3
+     2560x5968    14.57MP  FLUX.3
+     2672x6256    15.94MP  FLUX.3 4k
+
+2:1 (Panorama)   (19 条)
+     1024x512      0.50MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1280x640      0.78MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1440x720      0.99MP  Krea-2 模板 | FLUX.2 1MP | FLUX.3 1k | MOSS 1M
+     1536x768      1.12MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1760x880      1.48MP  MOSS 1.5M
+     1792x896      1.53MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1920x960      1.76MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2048x1024     2.00MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS | MOSS 2M
+     2160x1088     2.24MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2560x1280     3.12MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     2880x1440     3.96MP  FLUX.2 | FLUX.3 | MOSS
+     2896x1440     3.98MP  FLUX.2 4MP | FLUX.3 2k
+     3072x1536     4.50MP  FLUX.3
+     3440x1728     5.67MP  FLUX.3
+     3584x1792     6.12MP  FLUX.3
+     3840x1920     7.03MP  FLUX.3
+     4096x2048     8.00MP  FLUX.3
+     5120x2560    12.50MP  FLUX.3
+     5792x2896    16.00MP  FLUX.3 4k
+
+1:2 (Portrait Panorama)   (19 条)
+      512x1024     0.50MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      640x1280     0.78MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      720x1440     0.99MP  Krea-2 模板 | FLUX.2 1MP | FLUX.3 1k | MOSS 1M
+      768x1536     1.12MP  SD1.5 | SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      880x1760     1.48MP  MOSS 1.5M
+      896x1792     1.53MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+      960x1920     1.76MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1024x2048     2.00MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS | MOSS 2M
+     1088x2160     2.24MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1280x2560     3.12MP  SDXL | Qwen-Image 1.0 | Qwen-Image 2.1 | Krea-2 | FLUX.2 | FLUX.3 | MOSS
+     1440x2880     3.96MP  FLUX.2 | FLUX.3 | MOSS
+     1440x2896     3.98MP  FLUX.2 4MP | FLUX.3 2k
+     1536x3072     4.50MP  FLUX.3
+     1728x3440     5.67MP  FLUX.3
+     1792x3584     6.12MP  FLUX.3
+     1920x3840     7.03MP  FLUX.3
+     2048x4096     8.00MP  FLUX.3
+     2560x5120    12.50MP  FLUX.3
+     2896x5792    16.00MP  FLUX.3 4k

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local dev probes (they drive a headless browser / a local server, so they carry
+# machine specific paths and are not part of the node)
+tools/frontend/
+tools/probe_*.js
+tools/cdp_probe.mjs
+tools/e2e_prompt.py
+tools/extract_source.cjs
+tools/scan_frontend.cjs
+probe_*.json
+*.latent
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
