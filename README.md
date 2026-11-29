@@ -30,6 +30,20 @@ so the two can live in the same workflow.
 └──────────────────────────────┘
 ```
 
+## 界面
+
+三个下拉就是三层选择。第三层的下拉里，每一条都带 `比例 · 像素 · 面积 · 支持该尺寸的模型`，官方桶还会额外标 `官方`：
+
+![节点 + 分辨率列表](https://raw.githubusercontent.com/Omg-ciTy/Comfyui-model-resolution-selector-AAA/main/docs/images/node-resolution-list.png)
+
+第一层：17 个比例（前 8 个与内置 `ResolutionSelector` 同名，新版前端会显示成中文）：
+
+![比例列表](https://raw.githubusercontent.com/Omg-ciTy/Comfyui-model-resolution-selector-AAA/main/docs/images/node-ratio-list.png)
+
+第二层：模型家族，选完第三层立刻只剩这个家族认可的尺寸：
+
+![模型列表](https://raw.githubusercontent.com/Omg-ciTy/Comfyui-model-resolution-selector-AAA/main/docs/images/node-model-list.png)
+
 ## 安装
 
 **方式一：ComfyUI Registry（推荐，可在 Manager 里升级）**
